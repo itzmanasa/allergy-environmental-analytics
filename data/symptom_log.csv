@@ -1,0 +1,6 @@
+﻿date,city,sneezing_severity,breathing_difficulty,eye_irritation,medication_taken,outdoor_exposure_hours,citrus_consumed,curd_consumed
+01-01-26,Bangalore,3,2,1,1,2,1,0
+02-01-26,Bangalore,2,2,4,1,2,1,1
+03-01-26,Bangalore,2,3,5,1,2,0,1
+04-01-26,Bangalore,0,0,4,0,2,0,0
+05-01-26,Bangalore,4,4,2,1,2,0,0
