@@ -42,19 +42,19 @@ This file will contain:
 
 \- Environment Dataset Schema (Frozen):
 
-&nbsp;	date (YYYY-MM-DD)
+ 	date (YYYY-MM-DD)
 
-&nbsp;	city
+ 	city
 
-&nbsp;	AQI
+ 	AQI
 
-&nbsp;	PM2\_5
+ 	PM2\_5
 
-&nbsp;	PM10
+ 	PM10
 
-&nbsp;	temperature
+ 	temperature
 
-&nbsp;	humidity
+ 	humidity
 
 
 
@@ -123,7 +123,28 @@ This file will contain:
 * AQI is used as a high-level indicator of air pollution, along with PM2.5 and PM10 for finer-grained analysis. These variables are used for correlation and risk pattern analysis, not medical diagnosis.
 * Loaded environment dataset and converted date column to datetime.
 * Merged symptom and environmental datasets using date and city as keys.
-* 
+* Validated merged dataset for row consistency and missing environmental values.
+
+
+
+
+
+
+
+### **Day 5 – AQI EDA + INTERACTION EFFECTS:**
+
+* Verified AQI and particulate ranges using summary statistics.
+* Scatter and trendline used to visually assess relationship between AQI and symptom severity.
+* Explored lagged AQI to assess delayed environmental effects on symptoms.
+* Interaction plot suggests AQI–symptom relationship may differ based on citrus consumption status.
+* Visual interaction analysis performed to explore whether medication usage moderates AQI-related symptom severity.
+* Computed correlation matrix to preview relationships between environmental variables and symptom measures.
+* Visual exploration suggests AQI is associated with changes in symptom severity.
+* Lagged AQI analysis indicates potential delayed environmental effects.
+* Interaction plots suggest symptom responses may vary based on food intake and medication usage.
+* All findings are observational and do not imply causation.
+
+
 
 
 
